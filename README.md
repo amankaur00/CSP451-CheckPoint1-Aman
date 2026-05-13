@@ -18,8 +18,8 @@ workflows, commit conventions, and branching strategies.
 ### Steps
 1. Clone the repository:
    ```bash
-   git clone https://github.com/DC-Seneca/CK1.git
-   cd CK1/csp451-checkpoint1
+   git clone https://github.com/amankaur00/CSP451-CheckPoint1-Aman.git
+   cd CK1/csp451-checkpoint1-Aman
    ```
 
 2. Navigate to the project directory:
@@ -60,10 +60,9 @@ git diff
 6. Open a Pull Request
 
 ## License
+This project demonstrates Git version control, GitHub repository management, branching workflows, pull requests, and collaborative development practices.
 
-This project is created for educational purposes as part of CSP451 coursework at Seneca College.
-
-Copyright (c) 2026
+Copyright (c) 2026 Amandeep Kaur
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
